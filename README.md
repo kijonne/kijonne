@@ -113,7 +113,7 @@ Currently exploring:
 
 ## 🚀 Projects
 
-### 🟢 Zhila — Dispatch System
+### 🟢 [Zhila — Dispatch System](https://github.com/RuttiTuttii/zhila)
 
 `Go` `React` `TypeScript` `Docker`
 
@@ -129,7 +129,7 @@ A dispatch system designed to help coordinate field teams and manage incoming re
 
 ---
 
-### 🎓 EduFlow — EdTech Platform
+### 🎓 [EduFlow — EdTech Platform](https://github.com/RuttiTuttii/EduFlow-PSB)
 
 `Node.js` `TypeScript` `Express` `SQLite`
 
@@ -145,7 +145,7 @@ An educational platform integrating AI-powered features into the learning proces
 
 ---
 
-### 🌍 Arctic Network — Climate Monitoring
+### 🌍 [Arctic Network — Climate Monitoring](https://github.com/RuttiTuttii/Arctic-Network)
 
 `React` `Node.js` `TypeScript` `Tailwind CSS`
 
@@ -161,7 +161,7 @@ A web platform for environmental monitoring and climate data visualization.
 
 ---
 
-### 📰 MoodNews — News Sentiment Analysis Platform
+### 📰 [MoodNews — News Sentiment Analysis Platform](https://github.com/kijonne/news-sentiment)
 
 <sub>🟢 CURRENTLY IN DEVELOPMENT</sub>
 
