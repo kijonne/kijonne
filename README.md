@@ -180,6 +180,24 @@ A news aggregation and analysis platform that uses NLP to evaluate the sentiment
 
 ---
 
+### 🚗 [GLASS//LAB — Car Detailing Landing Page](https://github.com/kijonne/GLASSLAB)
+
+`React` `TypeScript` `Vite` `Tailwind CSS` `Framer Motion` `React Hook Form` `Zod`
+
+A landing page for an automotive detailing studio, developed as a personal practice project to explore new tools and improve frontend development skills.
+
+**My role: Frontend Developer**
+
+- Built a responsive landing page from scratch.
+- Structured the application into reusable React components.
+- Implemented interactive service sections and navigation.
+- Created a portfolio with filtering and an image lightbox.
+- Developed a before-and-after comparison slider.
+- Added animations and transitions using Framer Motion.
+- Implemented a booking form with validation using React Hook Form and Zod.
+
+---
+
 ## 📊 GitHub Analytics
 
 <div align="center">
